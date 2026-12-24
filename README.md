@@ -28,6 +28,33 @@ Leia as dicas em https://github.com/inematds/gpt62-rende-mais/blob/main/DICAS.md
 
 Conferido em 18/11/2026. Os textos de `prompts/` foram escritos por nós.
 
+## Quanto custa
+
+O guia, as dicas e os textos prontos são grátis. Você só precisa de acesso a uma IA, como o Codex ou o ChatGPT, e o uso conta no limite do seu plano. O kit não cobra por uso. Para saber o valor da assinatura, confira o preço no site oficial.
+
+- **🧠 IA:** Lê as dicas, analisa como você trabalha e segue os textos que você cola. Isso gasta o limite do seu plano, como qualquer outro pedido.
+- **⚙️ Programa, sem IA:** Não há nada para instalar: ler e copiar os textos não gasta IA. O teste opcional é um programa que roda no seu computador, mas chama a IA.
+- **🔌 Serviço externo:** O kit não chama nenhuma API paga. Só há cobrança por uso se você levar os textos para um sistema seu, ligado direto ao modelo.
+
+## O que vem no kit
+
+Este kit serve para você delegar trabalho ao GPT-6.2 Astra e Sol com pedidos mais claros, menos paradas e menos surpresas; todos os arquivos da lista estão em português. Para isso, você recebe:
+
+**As dicas e os textos prontos**
+
+- **[Coleção de 9 dicas](DICAS.md)**: mostra como pedir melhor, ajustar o uso e rever regras antigas, com data, situação e para quem serve cada dica.
+- **[Texto para ir até o fim](prompts/ir-ate-o-fim.md)**: pede que a IA siga até entregar e só pare em caso de bloqueio, mudança de escopo, decisão sua ou risco sem volta.
+- **[Texto para contar o que faltou](prompts/contar-bloqueios.md)**: pede que a IA diga o que não foi feito e o motivo; o efeito deste texto ainda não foi comprovado.
+- **[Texto para uma resposta completa](prompts/resposta-completa.md)**: pede uma resposta final que comece pelo principal e faça sentido para quem não acompanhou o trabalho.
+- **[Texto para trabalhos de código](prompts/codigo-do-projeto.md)**: pede que a IA siga o jeito do projeto, reaproveite o que existe e escreva código fácil de ler.
+
+**O que vem junto**
+
+- **[Registro do teste](teste/PROVA.md)**: conta como 11 respostas válidas lidaram com uma tarefa impossível e explica o que o teste não prova.
+- **[Respostas do teste](teste/resultado)**: guarda o que o Astra e o Sol responderam, com e sem o texto que pede para contar o que faltou.
+- **[Programa para repetir o teste](teste/medir_bloqueio.sh)**: envia a tarefa impossível aos dois modelos pelo Codex e guarda as respostas; quem lê e avalia é você.
+- **[Ficha para enviar uma dica](.github/ISSUE_TEMPLATE/dica.md)**: pergunta o que você fez, em qual modelo, o que mudou e se há documento oficial ou teste que mostre isso.
+
 ---
 
 ## Instalação técnica

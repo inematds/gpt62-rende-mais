@@ -158,7 +158,7 @@
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
   .pp{white-space:pre-wrap;margin:.7em 0 .6em;max-width:80ch}
   .copiar{cursor:pointer;font-size:.85rem}
-</style></head>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style></head>
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">⚡</span> GPT-6.2 Does More</a>
@@ -197,7 +197,7 @@
 </header>
 <main>
 <section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">In one sentence</span>
+<span class="kicker chip">What this kit is for</span>
 <p><strong>GPT-6.2 Does More is a living collection of tips for using Astra and Sol more effectively</strong>, OpenAI’s new models, from the company behind ChatGPT. It’s for people who delegate work to AI and want fewer stops and fewer surprises. Each tip tells you what to do, what kind of use it’s for, and, when it makes sense, includes text you can paste into your prompt. It’s based on <strong>official OpenAI publications</strong> (<a href="#base">see where it comes from</a>), and new tips are added as they’re verified. Just read and copy.</p>
 <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="What changes with GPT-6.2 set up well: it follows through, says what got stuck, uses the right amount of effort, and gives an appropriately detailed response" loading="lazy" src="../assets/banner-grade-en.jpg" style="width:100%;display:block"/></figure>
 </div></section>
@@ -263,6 +263,52 @@
 <div class="troca"><div class="n">8</div><div><h3>Don’t rewrite the beginning halfway through the work <span class="quem">custom systems only</span></h3><p>This applies to anyone with a program connected directly to the model. Changing the initial instructions midway through a conversation makes the system discard its reasoning so far, and the response may get worse and cost more.</p></div></div>
 <div class="troca"><div class="n">9</div><div><h3>Clean up the old instructions <span class="quem">any work · to test</span></h3><p>Instructions saved in your tool or project, written for earlier models, can get in the way. For example: "ask for my approval before taking any step". Keep approval requirements before sending, deleting, paying, or doing anything irreversible. The guidance was written for GPT-6 Astra; with 6.2, it’s worth testing one change at a time.</p></div></div>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the tips, and the ready-made texts are free. You only need access to an AI, such as Codex or ChatGPT, and usage counts toward your plan's limit. The kit doesn't charge for usage. To find out the subscription price, check the official website.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>It reads the tips, analyzes how you work, and follows the texts you paste. This uses your plan's limit, like any other request.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>There's nothing to install: reading and copying the texts doesn't use any AI. The optional test is a program that runs on your computer, but it calls the AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>The kit doesn't call any paid API. You're only charged for usage if you take the texts into a system of your own, connected directly to the model.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Read the tips and copy the ready-made texts</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Ask your AI to analyze your case</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Paste a ready-made text into your prompt or your instructions</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Repeat the test in Codex (optional)</td><td data-l="Who does it">🧠 AI, called by a program</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">fixed in the code</td></tr>
+</table></div>
+<p class="cu-n">The optional test uses the most: with 3 rounds, it makes 12 requests to the AI, and the models are written in teste/medir_bloqueio.sh.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you delegate work to GPT-6.2 Astra and Sol with clearer requests, fewer stops, and fewer surprises; all the files in the list are in Portuguese. You get everything in the list below. The tips are free and the texts are ready to copy and paste; you need access to the model, and repeating the test requires Codex with a subscription.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The tips and the ready-made texts</h3>
+<ul class="lista sim">
+<li><div><strong>Collection of 9 tips (in Portuguese)</strong><span>shows how to ask better, adjust how you use the models, and revisit old rules, with the date, the status, and who each tip is for.</span></div></li>
+<li><div><strong>Text for going all the way (in Portuguese)</strong><span>asks the AI to keep going until it delivers and to stop only for a blocker, a change of scope, a decision that's yours, or a risk that can't be undone.</span></div></li>
+<li><div><strong>Text for reporting what was left out</strong><span>asks the AI to say what wasn't done and why; the effect of this text hasn't been proven yet.</span></div></li>
+<li><div><strong>Text for a complete answer (in Portuguese)</strong><span>asks for a final answer that starts with what matters most and makes sense to someone who didn't follow the work.</span></div></li>
+<li><div><strong>Text for coding work</strong><span>asks the AI to follow the project's way of doing things, reuse what already exists, and write code that's easy to read.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Test record (in Portuguese)</strong><span>tells how 11 valid answers handled an impossible task and explains what the test doesn't prove.</span></div></li>
+<li><div><strong>Test answers</strong><span>keeps what Astra and Sol answered, with and without the text that asks them to report what was left out.</span></div></li>
+<li><div><strong>Program for repeating the test</strong><span>sends the impossible task to both models through Codex and saves the answers; you're the one who reads and evaluates them.</span></div></li>
+<li><div><strong>Form for submitting a tip</strong><span>asks what you did, on which model, what changed, and whether there's an official document or a test that shows it.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap">
 <span class="chip">How to get started</span>
 <h2>Ask your AI to <span class="amb">analyze your case</span></h2>

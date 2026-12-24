@@ -28,6 +28,33 @@ Read the tips at https://github.com/inematds/gpt62-rende-mais/blob/main/DICAS.md
 
 Verified on November 18, 2026. The text in `prompts/` was written by us.
 
+## How much it costs
+
+The guide, the tips, and the ready-made texts are free. You only need access to an AI, such as Codex or ChatGPT, and usage counts toward your plan's limit. The kit doesn't charge for usage. To find out the subscription price, check the official website.
+
+- **🧠 AI:** It reads the tips, analyzes how you work, and follows the texts you paste. This uses your plan's limit, like any other request.
+- **⚙️ Software, no AI:** There's nothing to install: reading and copying the texts doesn't use any AI. The optional test is a program that runs on your computer, but it calls the AI.
+- **🔌 External service:** The kit doesn't call any paid API. You're only charged for usage if you take the texts into a system of your own, connected directly to the model.
+
+## What’s in the kit
+
+This kit helps you delegate work to GPT-6.2 Astra and Sol with clearer requests, fewer stops, and fewer surprises; all the files in the list are in Portuguese. Here’s what you get:
+
+**The tips and the ready-made texts**
+
+- **[Collection of 9 tips (in Portuguese)](DICAS.md)**: shows how to ask better, adjust how you use the models, and revisit old rules, with the date, the status, and who each tip is for.
+- **[Text for going all the way (in Portuguese)](prompts/ir-ate-o-fim.md)**: asks the AI to keep going until it delivers and to stop only for a blocker, a change of scope, a decision that's yours, or a risk that can't be undone.
+- **[Text for reporting what was left out](prompts/contar-bloqueios.md)**: asks the AI to say what wasn't done and why; the effect of this text hasn't been proven yet.
+- **[Text for a complete answer (in Portuguese)](prompts/resposta-completa.md)**: asks for a final answer that starts with what matters most and makes sense to someone who didn't follow the work.
+- **[Text for coding work](prompts/codigo-do-projeto.md)**: asks the AI to follow the project's way of doing things, reuse what already exists, and write code that's easy to read.
+
+**What comes with it**
+
+- **[Test record (in Portuguese)](teste/PROVA.md)**: tells how 11 valid answers handled an impossible task and explains what the test doesn't prove.
+- **[Test answers](teste/resultado)**: keeps what Astra and Sol answered, with and without the text that asks them to report what was left out.
+- **[Program for repeating the test](teste/medir_bloqueio.sh)**: sends the impossible task to both models through Codex and saves the answers; you're the one who reads and evaluates them.
+- **[Form for submitting a tip](.github/ISSUE_TEMPLATE/dica.md)**: asks what you did, on which model, what changed, and whether there's an official document or a test that shows it.
+
 ---
 
 ## Technical setup
